@@ -1,0 +1,7 @@
+package com.saucedemo.enums;
+
+public enum WaitStrategy {
+    PAGE_LOAD, CLICKABLE, PRESENCE, VISIBLE, NONE, HANDLE_STALE_ELEMENT, URL_CONTAINS, TITLE_CONTAINS, INVISIBILITY, VISIBILITY_OF_ALL_ELEMENTS, // New strategy for List<WebElement>
+    ELEMENT_TO_BE_ENABLED, // New strategy for WebElement
+    PRESENCE_OF_ALL_ELEMENTS_LOCATED, ELEMENT_TO_BE_INVISIBLE
+}
