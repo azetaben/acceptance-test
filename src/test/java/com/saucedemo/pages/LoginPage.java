@@ -115,14 +115,18 @@ public class LoginPage extends Page implements TypedFieldInputPage, MessageBelow
     }
 
     public void enterUsername(String username) {
-        Objects.requireNonNull(username, "Username must not be null");
+        if (username == null) {
+            username = "";
+        }
         usernameInputField.clear();
         usernameInputField.sendKeys(username);
         log.info("Entered username value: " + username);
     }
 
     public void enterPassword(String password) {
-        Objects.requireNonNull(password, "Password must not be null");
+        if (password == null) {
+            password = "";
+        }
         passwordInputField.clear();
         passwordInputField.sendKeys(password);
         log.info("Entered password value (masked), length: " + password.length());
